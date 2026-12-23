@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Click Speed Game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="game">
+<nav><a class="logo" href="index.html">⚡ Click &amp; Create</a><div><a href="index.html">Home</a><a href="click-speed.html" class=on>Click speed</a><a href="todo.html">To-do list</a></div></nav>
+<main>
+<header class="banner"><div><h1>READY, SET, CLICK!</h1><p>Ten seconds. Every click counts.</p><p class="big">Score <span id="live">0</span></p><a class="btn" href="#play">Play now</a></div><div class="art" data-parallax><img class="orbit" src="assets/animations/orbit.svg" alt=""><img class="hero" src="assets/images/mouse.svg" alt="mouse illustration"></div></header><section id="play" class="glass panel reveal">
+<div class="stats"><p>Time<b id="time">10</b></p><p>Score<b id="score">0</b></p><p>Best<b id="best">0</b></p></div>
+<button id="clicker" disabled>CLICK</button>
+<p id="hint">Press Start, then click the big button.</p>
+<button class="btn" id="start">Start</button> <button class="btn alt" id="restart">Restart</button>
+<div id="result" class="result" hidden><h2 id="message"></h2><b id="final"></b><p id="cps"></p><button class="btn" id="again">Play again</button></div>
+</section>
+</main>
+<footer><b>Click &amp; Create</b><p>Play for ten seconds. Then get something done.</p></footer>
+<script src="js/main.js"></script>
+<script src="js/click-speed.js"></script>
+</body>
+</html>
