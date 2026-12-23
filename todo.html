@@ -1,22 +1,68 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>To-Do List</title>
-<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body class="tasks">
-<nav><a class="logo" href="index.html">⚡ Click &amp; Create</a><div><a href="index.html">Home</a><a href="click-speed.html">Click speed</a><a href="todo.html" class=on>To-do list</a></div></nav>
+
+<nav>
+<a class="logo" href="index.html">⚡ Click &amp; Create</a>
+
+<div>
+<a href="index.html">Home</a>
+<a href="click-speed.html">Click speed</a>
+<a href="todo.html" class="on">To-do list</a>
+</div>
+</nav>
+
 <main>
-<header class="banner"><div><h1>MAKE EVERY TASK COUNT.</h1><p>Plan it. Do it. Complete it.</p><a class="btn" href="#list">Add a task</a></div><div class="art" data-parallax><img class="orbit" src="assets/animations/orbit.svg" alt=""><img class="hero" src="assets/images/checklist.svg" alt="checklist illustration"></div></header><section id="list" class="glass panel reveal">
-<h2 id="counter">Tasks: 0</h2><div class="bar"><i id="progress"></i></div>
-<div class="row"><input id="input" placeholder="What needs doing?" maxlength="100" aria-label="New task"><button class="btn" id="add">Add task</button></div>
-<ul id="tasks"></ul><p id="done" hidden>🎉 All tasks completed. Great work!</p>
+
+<header class="banner">
+<div>
+<h1>MAKE EVERY TASK COUNT.</h1>
+<p>Plan it. Do it. Complete it.</p>
+<a class="btn" href="#list">Add a task</a>
+</div>
+
+<div class="art" data-parallax>
+<img class="hero" src="checklist.svg" alt="checklist illustration">
+</div>
+</header>
+
+<section id="list" class="glass panel reveal">
+
+<h2 id="counter">Tasks: 0</h2>
+
+<div class="bar">
+<i id="progress"></i>
+</div>
+
+<div class="row">
+<input id="input" placeholder="What needs doing?" maxlength="100" aria-label="New task">
+<button class="btn" id="add">Add task</button>
+</div>
+
+<ul id="tasks"></ul>
+
+<p id="done" hidden>🎉 All tasks completed. Great work!</p>
+
 </section>
 </main>
-<footer><b>Click &amp; Create</b><p>Play for ten seconds. Then get something done.</p></footer>
-<script src="js/main.js"></script>
-<script src="js/todo.js"></script>
+
+<footer>
+<b>Click &amp; Create</b>
+<p>Play for ten seconds. Then get something done.</p>
+</footer>
+
+<script src="main.js"></script>
+<script src="todo.js"></script>
+
 </body>
 </html>
+```
